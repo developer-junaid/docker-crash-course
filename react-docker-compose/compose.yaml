@@ -1,0 +1,9 @@
+services:
+  web: # for web app
+    build:
+      context: .
+    ports:
+      - 5173:5173 # map the port 5173 of the container to the port 5173 of the host
+    volumes:
+      - .:/app # mount the current directory to the container
+      - /app/node_modules # mount the node_modules directory to the container
