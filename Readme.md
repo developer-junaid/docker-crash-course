@@ -8,6 +8,14 @@ A hands-on guide to Dockerizing a Frontend React App.
 
 ---
 
+## 📝 Notes
+
+![Docker Notes 1](docker-01.png)
+
+![Docker Notes 2](docker-02.png)
+
+---
+
 ## 📑 Table of Contents
 
 - [Getting Started](#-getting-started)
